@@ -10,7 +10,7 @@
 ### 🚀 About Me
 - 🔭 Currently building **Pairs Trading Algorithms** & backtesting frameworks  
 - 📈 Passionate about **Quantitative Finance, Algorithmic Trading, and AI**  
-- 🎯 Actively seeking **Quant Research (QR) & Quant Trading (QT) opportunities for Summer 2026**  
+- 🎯 Actively seeking **Quant Research (QR) & Quant Trading (QT) opportunities for Summer 2027**  
 - 🌱 Learning **Stochastic Calculus** & **Machine Learning for Trading**  
 - 📫 Contact me: ab12242@nyu.edu  
 - ⚡ Fun fact: I’m a **competitive tennis player 🎾**  
