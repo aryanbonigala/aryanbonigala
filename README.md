@@ -1,58 +1,44 @@
-<div align="center">
+# aryan bonigala
 
-# Hi 👋, I'm Aryan Bonigala  
-**Quant Finance & AI — building systematic trading strategies**  
+I build tools that keep AI agents honest, and trading systems that keep me honest.
 
-</div>
+Math + CS at NYU. Competitive tennis player.
 
----
+<br>
 
-### 🚀 About Me
-- 🔭 Currently building **Pairs Trading Algorithms** & backtesting frameworks  
-- 📈 Passionate about **Quantitative Finance, Algorithmic Trading, and AI**  
-- 🎯 Actively seeking **Quant Research (QR) & Quant Trading (QT) opportunities for Summer 2027**  
-- 🌱 Learning **Stochastic Calculus** & **Machine Learning for Trading**  
-- 📫 Contact me: ab12242@nyu.edu  
-- ⚡ Fun fact: I’m a **competitive tennis player 🎾**  
+**`now`**
 
----
+**Parabox** &nbsp;·&nbsp; head of product and ventures. A product lab and the parent company behind Traceback, Congruence and more.
 
-### 🌐 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/aryanbonigala/)  
+**Traceback** &nbsp;·&nbsp; founding engineer. AI agents that test real apps from plain-English instructions. They also spin up each pull request as a live app, test what changed and report back on GitHub.
 
----
+<br>
 
-### 🛠 Languages & Tools
-<p>
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
-  </a>
-  <a href="https://numpy.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="40" height="40"/>
-  </a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40"/>
-  </a>
-  <a href="https://matplotlib.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="40" height="40"/>
-  </a>
-</p>
+**`building`**
 
+[**landwaiter**](https://github.com/aryanbonigala/landwaiter) &nbsp;·&nbsp; customs for AI agents. Inspects what they download before they can use it. Still early.
 
----
+[**OpenCleaner**](https://github.com/aryanbonigala/OpenCleaner) &nbsp;·&nbsp; a task manager that explains itself in plain English.
 
-### 📂 Highlighted Projects
-- 🔹 [**FluxBT**](https://github.com/aryanbonigala/FluxBT) – A modular backtesting engine with vectorized execution, custom signal integration, and support for multi-strategy analysis.  
-- 🔹 [**Pairs Trading Strategy**](https://github.com/aryanbonigala/Pairs-Trading) – Statistical arbitrage framework with cointegration testing, hedge ratio estimation, and z-score mean-reversion signals.  
-- 🔹 [**SMU Final Trading Project**](https://github.com/Traders-SMU/traders-smu-final-project-submission-aryanbonigala) – End-to-end trading system prototype combining strategy research, backtesting, and reporting for academic evaluation.   
+<br>
 
----
+**`trading`**
 
-### 📊 GitHub Stats
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=aryanbonigala&show_icons=true&theme=dark" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanbonigala&layout=compact&theme=dark" height="180"/>
-</p>
+[**IMC Prosperity 4**](https://github.com/aryanbonigala/IMC-Prosperity-4) &nbsp;·&nbsp; 2,053rd of 18,803 teams, and 72nd in a manual round. The writeup covers what broke, too.
+
+[**FluxBT**](https://github.com/aryanbonigala/FluxBT) &nbsp;·&nbsp; a small backtester with slippage and commissions built in.
+
+[**Pairs Trading**](https://github.com/aryanbonigala/Pairs-Trading) &nbsp;·&nbsp; cointegration, hedge ratios and mean reversion.
+
+<br>
+
+**`open source`**
+
+[**graphify**](https://github.com/Graphify-Labs/graphify) &nbsp;·&nbsp; two fixes shipped, in [v0.9.33](https://github.com/Graphify-Labs/graphify/pull/2439) and [v0.9.42](https://github.com/Graphify-Labs/graphify/pull/2441)
+
+[**archify**](https://github.com/tt-a1i/archify) &nbsp;·&nbsp; [fixed animations drifting on held shots](https://github.com/tt-a1i/archify/pull/2133)
+
+<br>
+
+Looking for quant research and trading roles, Summer 2027.<br>
+[linkedin](https://www.linkedin.com/in/aryanbonigala/) &nbsp;·&nbsp; [email](mailto:ab12242@nyu.edu)
