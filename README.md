@@ -32,13 +32,5 @@ Math + CS at NYU. Competitive tennis player.
 
 <br>
 
-**`open source`**
-
-[**graphify**](https://github.com/Graphify-Labs/graphify) &nbsp;·&nbsp; two fixes shipped, in [v0.9.33](https://github.com/Graphify-Labs/graphify/pull/2439) and [v0.9.42](https://github.com/Graphify-Labs/graphify/pull/2441)
-
-[**archify**](https://github.com/tt-a1i/archify) &nbsp;·&nbsp; [fixed animations drifting on held shots](https://github.com/tt-a1i/archify/pull/2133)
-
-<br>
-
 Looking for quant research and trading roles, Summer 2027.<br>
 [linkedin](https://www.linkedin.com/in/aryanbonigala/) &nbsp;·&nbsp; [email](mailto:ab12242@nyu.edu)
